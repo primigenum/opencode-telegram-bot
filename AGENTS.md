@@ -1,5 +1,7 @@
 # AGENTS.md
 
+> **DEPRECATED:** Superseded by the native OpenCode Android app (`../opencode-android`); new features are frozen. Keep only critical maintenance if the user explicitly asks. The deploy service may stay running until migration.
+
 Instructions for AI agents working on **opencode-telegram-bot**, a Telegram bot that acts as a mobile client for OpenCode: it lets a user run and monitor coding tasks on a local machine through Telegram. Functional requirements and status: [PRODUCT.md](./PRODUCT.md).
 
 ## Stack
