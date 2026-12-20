@@ -1,5 +1,7 @@
 # OpenCode Telegram Bot (Bun port)
 
+> **DEPRECATED:** Superseded by the native OpenCode Android app (`../opencode-android`), which works better. Feature development is frozen; this repository is kept only for critical maintenance.
+
 [![CI](https://github.com/primigenum/opencode-telegram-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/primigenum/opencode-telegram-bot/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Bun](https://img.shields.io/badge/bun-%3E%3D1.4.0-f9f1e1)](https://bun.sh)
@@ -56,7 +58,7 @@ Everything else is identical. Same commands, same Telegram UX, same `.env` schem
 - **Interactive file browser** — use `/ls` to browse files and directories inside the current project, open subdirectories, go back, and download files by tapping them
 - **Attach a file to your next prompt** — tap **📎 Attach to next prompt** on a text file in `/ls`, and it is sent to OpenCode together with your next message, once
 
-Planned features currently in development are listed in [Current Task List](PRODUCT.md#current-task-list).
+Historical feature notes and the former task list live in [PRODUCT.md](PRODUCT.md#current-task-list).
 
 ## Prerequisites
 
